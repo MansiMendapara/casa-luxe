@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 95%;
+    --foreground: 0 0% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 15%;
+    --primary: 0 0% 15%;
+    --primary-foreground: 40 33% 95%;
+    --secondary: 31 28% 78%;
+    --secondary-foreground: 0 0% 15%;
+    --muted: 37 25% 90%;
+    --muted-foreground: 0 0% 38%;
+    --accent: 80 15% 37%;
+    --accent-foreground: 40 33% 95%;
+    --destructive: 0 68% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 32 22% 84%;
+    --input: 32 22% 84%;
+    --ring: 80 15% 37%;
+    --radius: 0.25rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f8f5ef;
+    color: #252525;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid #626b50;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .editorial-kicker {
+    @apply text-[11px] font-medium uppercase tracking-[0.22em] text-walnut;
+  }
+
+  .luxury-container {
+    @apply mx-auto w-full max-w-[1400px] px-5 sm:px-6 lg:px-10 xl:px-12;
+  }
+
+  .btn-luxury-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-charcoal px-7 py-3.5 text-xs font-medium uppercase tracking-[0.18em] text-ivory transition-colors duration-300 hover:bg-olive disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-luxury-outline {
+    @apply inline-flex items-center justify-center gap-2 border border-charcoal bg-transparent px-7 py-3.5 text-xs font-medium uppercase tracking-[0.18em] text-charcoal transition-colors duration-300 hover:bg-charcoal hover:text-ivory disabled:cursor-not-allowed disabled:opacity-50;
+  }
+}
+
+@layer utilities {
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

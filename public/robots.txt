@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /account
+Disallow: /checkout
+Disallow: /order-confirmation
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+Sitemap: https://casa-luxe.vercel.app/sitemap.xml
